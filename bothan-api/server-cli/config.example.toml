@@ -13,7 +13,7 @@ source_log_level = "error"
 # IPFS configuration
 [ipfs]
 # The endpoint for IPFS connection for Bothan to use.
-endpoint = "https://ipfs.io"
+endpoint = "https://ipfs.filebase.io"
 # Authentication method for the IPFS endpoint, None or Header.
 authentication = "None"
 
