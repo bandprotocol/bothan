@@ -22,7 +22,7 @@
 //!
 //! ```toml
 //! [ipfs]
-//! endpoint = "https://ipfs.io"
+//! endpoint = "https://ipfs.filebase.io"
 //! # authentication = { Header = { key = "Authorization", value = "Bearer ..." } }
 //! # timeout = 10
 //! ```
@@ -32,7 +32,7 @@ use std::time::Duration;
 use serde::{Deserialize, Serialize};
 
 /// The default IPFS endpoint URL.
-pub const DEFAULT_IPFS_ENDPOINT: &str = "https://ipfs.io";
+pub const DEFAULT_IPFS_ENDPOINT: &str = "https://ipfs.filebase.io";
 
 /// Authentication method for IPFS requests.
 #[derive(Clone, Debug, Default, Serialize, Deserialize)]

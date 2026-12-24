@@ -16,7 +16,8 @@ jobs:
     - run: cargo +nightly-2025-02-25 fmt --all --check
 
   clippy:
-    runs-on: ubuntu-latest
+    # The bundled RocksDB does not compile with the newer GCC on ubuntu-26.04.
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v4
     - uses: dtolnay/rust-toolchain@master
@@ -29,7 +30,8 @@ jobs:
         RUSTFLAGS: -D warnings
 
   test-stable:
-    runs-on: ubuntu-latest
+    # The bundled RocksDB does not compile with the newer GCC on ubuntu-26.04.
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v4
     - uses: dtolnay/rust-toolchain@master
